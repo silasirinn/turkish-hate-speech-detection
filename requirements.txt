@@ -1,0 +1,18 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+pandas==2.2.3
+scikit-learn==1.5.2
+joblib==1.4.2
+SQLAlchemy==2.0.36
+jinja2==3.1.4
+
+# Optional (BERTurk)
+transformers==4.46.3
+torch
+
+# Optional (Zemberek Real via Java)
+jpype1==1.5.1
+zemberek-python==0.2.3
+setuptools==75.6.0
+wheel==0.45.1
